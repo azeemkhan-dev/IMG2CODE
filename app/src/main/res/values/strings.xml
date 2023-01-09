@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IMG2CODE</string>
+    <string name="recent_news">Image To Code (OCR)</string>
+    <string name="in_news">
+        In App we are capturing the handwritten code using this application and convert the handwritten code into executable code. The main challenge is to recognize the characters from different styles of handwriting and converting them into respective executable code. Thus, a system is designed that recognizes the handwritten data to obtain an executable data.The output of this system depends upon the data that has to be written by the writer. Our system
+may offer 90 percent accuracy for handwritten code and gives the easiest and quickest way to execute handwritten code.
+</string>
+
+</resources>
