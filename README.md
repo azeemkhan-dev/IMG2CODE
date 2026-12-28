@@ -5,6 +5,8 @@ IMG2CODE is an Android application that captures **handwritten program code** wi
 > Master's final-year major project (MCA), PES University, Bangalore, 2023
 > Developed by **Azeem Khan** under the guidance of **Dr. Thenmozhi S**, Associate Professor.
 
+Built in 2023 for my MCA and uploaded to GitHub in December 2026. The commit dates follow the original work, not the upload.
+
 <p align="center">
   <img src="docs/screenshots/start.jpg" width="200" alt="Splash screen">
   <img src="docs/screenshots/main.jpg" width="200" alt="Home screen">
